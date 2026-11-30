@@ -1,8 +1,5 @@
 <script setup lang="ts">
-import { ArrowRight, CalendarDays } from '@lucide/vue'
-import { Button } from '@/components/ui/button'
-import { site } from '@/config/site'
-import TelemetryPanel from './TelemetryPanel.vue'
+import { CalendarDays } from '@lucide/vue'
 
 const proofPoints = [
   { value: '99.99%', label: 'Core Availability' },
@@ -13,42 +10,51 @@ const proofPoints = [
 </script>
 
 <template>
-  <section id="home" aria-labelledby="hero-title" class="relative flex flex-1 overflow-hidden bg-[#f4f7ff]">
-    <div class="pointer-events-none absolute inset-0" aria-hidden="true" style="background: radial-gradient(circle at 47% 90%, rgba(216,239,255,.75), transparent 35%), radial-gradient(circle at 87% 32%, rgba(231,237,255,.8), transparent 39%);"></div>
-    <div class="relative mx-auto grid w-full max-w-[1440px] min-w-0 grid-cols-[minmax(0,1fr)] gap-12 px-5 pb-20 pt-20 sm:px-8 sm:pb-24 sm:pt-24 lg:grid-cols-[minmax(0,1.27fr)_minmax(0,0.9fr)] lg:items-center lg:gap-12 lg:px-12 lg:pb-28 lg:pt-24 xl:gap-20">
-      <div class="min-w-0">
-        <div class="mb-5 inline-flex max-w-full items-center gap-2 border-l-2 border-[#4bbbd8] bg-[#e5efff] px-3 py-1.5 font-mono text-[9px] font-semibold uppercase tracking-[0.17em] text-[#204d7b] sm:text-[10px]">
-          <span class="size-1 shrink-0 rounded-full bg-[#42b9c3]"></span>
-          <span>Enterprise IT Infrastructure &amp; Cybersecurity</span>
-        </div>
+  <section id="home" aria-labelledby="hero-title" class="relative overflow-hidden bg-[#edf2ff]">
+    <div class="pointer-events-none absolute inset-0" aria-hidden="true" style="background:radial-gradient(circle at 74% 72%,rgba(215,246,255,.78),transparent 30%),radial-gradient(circle at 97% 14%,rgba(209,220,246,.8),transparent 31%);"></div>
+    <div class="relative mx-auto grid w-full max-w-[1360px] items-center gap-12 px-5 pb-20 pt-20 sm:px-8 sm:pb-24 sm:pt-24 lg:min-h-[740px] lg:grid-cols-[minmax(0,1.05fr)_minmax(0,.95fr)] lg:gap-8 lg:px-10 lg:py-20 xl:min-h-[800px]">
+      <div class="hero-enter min-w-0">
+        <p class="mb-5 inline-flex max-w-full items-center gap-2 bg-[#e2eafc] px-3 py-1.5 font-mono text-[10px] font-bold uppercase tracking-[0.13em] text-[#2b5e9e] sm:text-[11px]">
+          <span class="size-1.5 shrink-0 rounded-full bg-[#50add7]" aria-hidden="true"></span>
+          Enterprise IT Infrastructure &amp; Cybersecurity
+        </p>
 
-        <h1 id="hero-title" class="max-w-[720px] text-[clamp(2.55rem,4.6vw,3.5rem)] leading-[1.1] font-bold tracking-[-0.055em] text-[#17365f] text-balance">
-          <span class="lg:block">Your Trusted Technology </span><span class="lg:block">Partner for IT </span><span class="lg:block">Infrastructure &amp; </span><span class="lg:block">Cybersecurity</span>
+        <h1 id="hero-title" class="max-w-[740px] text-[clamp(2.65rem,4vw,3.6rem)] leading-[1.04] font-bold tracking-[-0.055em] text-[#163e75] text-balance">
+          Your Trusted Technology<br class="hidden xl:block" /> Partner for IT<br class="hidden xl:block" /> Infrastructure &amp;<br class="hidden xl:block" /> Cybersecurity
         </h1>
 
-        <p class="mt-6 max-w-[650px] text-[15px] leading-[1.72] text-[#3b4b60] sm:text-[16px] lg:text-[17px]">
+        <p class="mt-6 max-w-[660px] text-[16px] leading-[1.7] text-[#415066] sm:text-[17px]">
           CyNetX Co., Ltd. provides comprehensive, high-standard Information Technology and Cybersecurity solutions for businesses and organizations. We build robust, secure IT infrastructure and help organizations seamlessly execute their digital transformation using modern technologies.
         </p>
 
         <div class="mt-7 flex flex-wrap gap-3">
-          <Button as-child class="h-11 rounded-[2px] bg-[#123d75] px-5 text-[12px] font-semibold text-white shadow-none hover:bg-[#0b2c57]">
-            <a href="#solutions">Explore Our Solutions <ArrowRight class="size-3.5" aria-hidden="true" /></a>
-          </Button>
-          <Button as-child variant="outline" class="h-11 rounded-[2px] border-[#b9cce4] bg-white px-5 text-[12px] font-semibold text-[#123d75] shadow-none hover:bg-[#eaf1ff]">
-            <a :href="'mailto:' + site.contact.email + '?subject=Consultation%20request'"><CalendarDays class="size-3.5" aria-hidden="true" /> Request a Consultation</a>
-          </Button>
+          <a href="#solutions" class="inline-flex min-h-11 items-center justify-center rounded-[2px] bg-[#123d75] px-5 text-[13px] font-semibold text-white transition-colors duration-200 hover:bg-[#0b2e59] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#4a90d4]">Explore Our Solutions</a>
+          <a href="/contact/#contact-inquiry" class="inline-flex min-h-11 items-center justify-center gap-2 rounded-[2px] border border-[#c5d3e9] bg-white px-5 text-[13px] font-semibold text-[#123d75] transition-colors duration-200 hover:bg-[#f5f8ff] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#4a90d4]">
+            <CalendarDays class="size-4" aria-hidden="true" /> Request a Consultation
+          </a>
         </div>
 
-        <dl class="mt-14 grid max-w-[690px] grid-cols-2 gap-x-4 gap-y-8 sm:grid-cols-4 sm:gap-x-5">
-          <div v-for="point in proofPoints" :key="point.value" class="border-l border-[#b9d1ec] pl-3 first:border-l-0 first:pl-0 sm:border-l-0 sm:pl-0">
-            <dt class="font-mono text-[11px] font-bold tracking-[0.09em] text-[#244d80]">{{ point.value }}</dt>
-            <dd class="mt-1 text-[10px] leading-4 text-[#536985] sm:text-[11px]">{{ point.label }}</dd>
+        <dl class="mt-14 grid max-w-[680px] grid-cols-2 gap-x-5 gap-y-6 sm:grid-cols-4 sm:gap-6 lg:mt-16">
+          <div v-for="point in proofPoints" :key="point.value">
+            <dt class="font-mono text-[11px] font-bold tracking-[0.1em] text-[#225a9d]">{{ point.value }}</dt>
+            <dd class="mt-1 text-[12px] leading-4 text-[#53657e]">{{ point.label }}</dd>
           </div>
         </dl>
       </div>
 
-      <div class="w-full max-w-[580px] min-w-0 justify-self-center lg:justify-self-end">
-        <TelemetryPanel />
+      <div class="hero-mark flex min-w-0 items-center justify-center pb-2 lg:justify-end" aria-label="CyNetX enterprise systems emblem" role="img">
+        <div class="flex items-center gap-4 text-[#0b4e89] sm:gap-6">
+          <svg class="h-[106px] w-[86px] shrink-0 sm:h-[140px] sm:w-[112px] xl:h-[172px] xl:w-[138px]" viewBox="0 0 100 126" fill="none" aria-hidden="true">
+            <path d="M50 3 92 19v45c0 28-14 45-42 59C22 109 8 92 8 64V19L50 3Z" stroke="currentColor" stroke-width="5" stroke-linejoin="round"/>
+            <path d="M50 14 81 26v37c0 21-9 36-31 48-22-12-31-27-31-48V26L50 14Z" stroke="currentColor" stroke-width="2.8" stroke-linejoin="round" opacity=".65"/>
+            <path d="M50 33v19M50 52 33 62v21M50 52l17 10v21M50 78v24M33 83l17 10 17-10" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+            <rect x="41" y="29" width="18" height="17" rx="3" fill="#edf2ff" stroke="currentColor" stroke-width="3.5"/>
+            <rect x="24" y="61" width="18" height="17" rx="3" fill="#edf2ff" stroke="currentColor" stroke-width="3.5"/>
+            <rect x="58" y="61" width="18" height="17" rx="3" fill="#edf2ff" stroke="currentColor" stroke-width="3.5"/>
+            <circle cx="50" cy="96" r="5" fill="#edf2ff" stroke="currentColor" stroke-width="3.5"/>
+          </svg>
+          <span class="whitespace-nowrap text-[clamp(3rem,5.3vw,5.5rem)] leading-none font-extrabold tracking-[-0.075em]">CyNetX</span>
+        </div>
       </div>
     </div>
   </section>

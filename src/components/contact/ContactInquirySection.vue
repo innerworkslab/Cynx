@@ -42,11 +42,11 @@ function submitInquiry() {
 </script>
 
 <template>
-  <section id="contact-inquiry" aria-labelledby="contact-inquiry-title" class="scroll-mt-20 bg-[#f7f8ff] py-20 sm:py-24 lg:py-28">
-    <div class="mx-auto grid w-full max-w-[1440px] items-start gap-8 px-5 sm:px-8 lg:grid-cols-[minmax(0,1.15fr)_minmax(360px,0.85fr)] lg:gap-10 lg:px-12">
+  <section id="contact-inquiry" aria-labelledby="contact-inquiry-title" class="scroll-mt-20 bg-[#f7f8ff] py-16 sm:py-20 lg:py-24">
+    <div class="mx-auto grid w-full max-w-[1360px] items-start gap-8 px-5 sm:px-8 lg:grid-cols-[minmax(0,1.15fr)_minmax(360px,0.85fr)] lg:gap-10 lg:px-10">
       <form class="rounded-[5px] bg-white px-5 py-7 shadow-[0_2px_7px_rgba(25,54,92,0.08)] sm:px-8 sm:py-8" @submit.prevent="submitInquiry">
         <p class="inline-flex items-center gap-1.5 font-mono text-[10px] font-bold uppercase tracking-[0.12em] text-[#225a91]"><Mail class="size-3.5" aria-hidden="true" />Consultation Dispatch</p>
-        <h2 id="contact-inquiry-title" class="mt-2 text-[clamp(1.75rem,2.6vw,2.55rem)] font-bold leading-[1.15] tracking-[-0.04em] text-[#15345d]">Send Us an Inquiry</h2>
+        <h1 id="contact-inquiry-title" class="mt-2 text-[clamp(1.75rem,2.6vw,2.55rem)] font-bold leading-[1.15] tracking-[-0.04em] text-[#15345d]">Send Us an Inquiry</h1>
         <p class="mt-2 max-w-[680px] text-[13px] leading-[1.6] text-[#526174] sm:text-[14px]">Connect directly with our infrastructure architects, cybersecurity specialists, and telecommunications engineering group.</p>
 
         <div class="mt-7 grid gap-4 sm:grid-cols-2">

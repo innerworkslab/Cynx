@@ -6,7 +6,7 @@ import NetworkCoreSection from '@/components/solutions/NetworkCoreSection.vue'
 import CybersecuritySection from '@/components/solutions/CybersecuritySection.vue'
 import CommunicationsSection from '@/components/solutions/CommunicationsSection.vue'
 import ConsultancySection from '@/components/solutions/ConsultancySection.vue'
-import SectorArchitecturesSection from '@/components/solutions/SectorArchitecturesSection.vue'
+import SolutionsProductsSection from '@/components/solutions/SolutionsProductsSection.vue'
 import SolutionsClosingSection from '@/components/solutions/SolutionsClosingSection.vue'
 </script>
 
@@ -20,7 +20,7 @@ import SolutionsClosingSection from '@/components/solutions/SolutionsClosingSect
       <CybersecuritySection />
       <CommunicationsSection />
       <ConsultancySection />
-      <SectorArchitecturesSection />
+      <SolutionsProductsSection />
       <SolutionsClosingSection />
     </main>
     <SiteFooter />

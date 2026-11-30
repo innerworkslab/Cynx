@@ -33,10 +33,10 @@ const sectors = [
 <template>
   <div class="mt-6">
     <div class="grid gap-5 md:grid-cols-3">
-      <article v-for="capability in capabilities" :key="capability.title" class="flex min-w-0 flex-col rounded-[5px] bg-white px-6 py-7 shadow-[0_1px_2px_rgba(26,56,95,0.035)] sm:px-7">
+      <article v-for="capability in capabilities" :key="capability.title" class="info-tile flex min-w-0 flex-col rounded-[5px] bg-white px-6 py-7 shadow-[0_1px_2px_rgba(26,56,95,0.035)] sm:px-7">
         <span class="flex size-10 items-center justify-center bg-[#e7eeff] text-[#174d83]"><component :is="capability.icon" class="size-5" :stroke-width="1.8" aria-hidden="true" /></span>
         <h3 class="mt-6 max-w-[350px] text-[20px] font-semibold leading-[1.17] tracking-[-0.035em] text-[#15345d]">{{ capability.title }}</h3>
-        <p class="mt-3 text-[12px] leading-[1.6] text-[#526174] sm:text-[13px]">{{ capability.description }}</p>
+        <p class="mt-3 text-[13px] leading-[1.6] text-[#526174] sm:text-[14px]">{{ capability.description }}</p>
         <p class="mt-auto inline-flex items-center gap-1.5 pt-7 font-mono text-[10px] font-semibold tracking-[0.04em] text-[#1764a5]"><BadgeCheck class="size-3.5 shrink-0" aria-hidden="true" />{{ capability.signal }}</p>
       </article>
     </div>
@@ -50,7 +50,7 @@ const sectors = [
         <span class="self-start bg-white px-2.5 py-1.5 font-mono text-[10px] font-semibold tracking-[0.04em] text-[#1764a5] sm:self-auto">Continuous Field Operational</span>
       </div>
       <ul class="mt-5 grid gap-2.5 sm:grid-cols-2 lg:grid-cols-4">
-        <li v-for="sector in sectors" :key="sector.title" class="flex min-w-0 items-center gap-3 bg-white px-3 py-3.5">
+        <li v-for="sector in sectors" :key="sector.title" class="info-tile flex min-w-0 items-center gap-3 bg-white px-3 py-3.5">
           <component :is="sector.icon" class="size-5 shrink-0 text-[#1764a5]" :stroke-width="1.8" aria-hidden="true" />
           <div class="min-w-0">
             <p class="text-[12px] font-semibold leading-[1.2] text-[#15345d]">{{ sector.title }}</p>

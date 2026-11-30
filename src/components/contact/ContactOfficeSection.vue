@@ -22,8 +22,8 @@ const visitorNotes = [
 </script>
 
 <template>
-  <section id="visit-office" aria-labelledby="visit-office-title" class="scroll-mt-20 bg-[#eef3ff] py-20 sm:py-24 lg:py-28">
-    <div class="mx-auto w-full max-w-[1440px] px-5 sm:px-8 lg:px-12">
+  <section id="visit-office" aria-labelledby="visit-office-title" class="scroll-mt-20 bg-[#eef3ff] py-16 sm:py-20 lg:py-24">
+    <div class="mx-auto w-full max-w-[1360px] px-5 sm:px-8 lg:px-10">
       <div class="flex flex-col gap-5 sm:flex-row sm:items-end sm:justify-between">
         <div class="max-w-[830px]">
           <p class="inline-flex items-center gap-1.5 font-mono text-[10px] font-bold uppercase tracking-[0.12em] text-[#225a91]"><Building2 class="size-3.5" aria-hidden="true" />Physical Headquarters &amp; Lab</p>

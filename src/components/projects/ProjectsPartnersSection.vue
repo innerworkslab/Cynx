@@ -51,19 +51,19 @@ const partners = [
 </script>
 
 <template>
-  <section id="project-partners" aria-labelledby="project-partners-title" class="scroll-mt-20 bg-[#fcfdff] py-20 sm:py-24 lg:py-28">
-    <div class="mx-auto w-full max-w-[1440px] px-5 sm:px-8 lg:px-12">
+  <section id="project-partners" aria-labelledby="project-partners-title" class="scroll-mt-20 bg-[#fcfdff] py-16 sm:py-20 lg:py-24">
+    <div class="mx-auto w-full max-w-[1360px] px-5 sm:px-8 lg:px-10">
       <div class="mx-auto max-w-[800px] text-center">
         <p class="font-mono text-[10px] font-bold uppercase tracking-[0.18em] text-[#225a91]">06 / Global Alliances</p>
         <h2 id="project-partners-title" class="mt-3 text-[clamp(2rem,3.2vw,3.1rem)] font-bold leading-[1.1] tracking-[-0.045em] text-[#17365f]">Technology Partners</h2>
-        <p class="mx-auto mt-3 max-w-[770px] text-[14px] leading-[1.6] text-[#485668] sm:text-[15px]">CyNetX collaborates with world-class original equipment manufacturers to engineer reliable, enterprise-grade architectures across Southeast Asia.</p>
+        <p class="mx-auto mt-3 max-w-[770px] text-[15px] leading-[1.6] text-[#485668] sm:text-[16px]">CyNetX collaborates with world-class original equipment manufacturers to engineer reliable, enterprise-grade architectures across Southeast Asia.</p>
       </div>
 
       <ul class="mt-10 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
-        <li v-for="partner in partners" :key="partner.name" class="flex min-w-0 flex-col rounded-[5px] bg-[#eef3ff] px-5 py-5 sm:px-6 sm:py-6">
+        <li v-for="partner in partners" :key="partner.name" class="info-tile flex min-w-0 flex-col rounded-[5px] bg-[#eef3ff] px-5 py-5 sm:px-6 sm:py-6">
           <h3 class="text-[19px] font-semibold leading-[1.2] tracking-[-0.03em] text-[#15345d]">{{ partner.name }}</h3>
           <p class="mt-1.5 font-mono text-[10px] font-semibold tracking-[0.05em] text-[#1764a5]">{{ partner.specialty }}</p>
-          <p class="mt-3 text-[12px] leading-[1.55] text-[#526174] sm:text-[13px]">{{ partner.description }}</p>
+          <p class="mt-3 text-[13px] leading-[1.55] text-[#526174] sm:text-[14px]">{{ partner.description }}</p>
         </li>
       </ul>
 

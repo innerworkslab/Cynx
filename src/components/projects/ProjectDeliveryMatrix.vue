@@ -33,7 +33,7 @@ const deliveries = [
     </div>
 
     <dl class="mt-5 space-y-2.5">
-      <div v-for="delivery in deliveries" :key="delivery.label" class="bg-[#103d3f] px-3 py-3.5 sm:px-4">
+      <div v-for="delivery in deliveries" :key="delivery.label" class="info-tile bg-[#103d3f] px-3 py-3.5 hover:bg-[#145052] sm:px-4">
         <div class="flex flex-wrap items-start justify-between gap-x-3 gap-y-1 font-mono text-[10px] leading-[1.3] tracking-[0.06em]">
           <dt class="text-[#a2d9df]">{{ delivery.label }}</dt>
           <dd class="font-semibold text-[#7ce5e0]">{{ delivery.status }}</dd>

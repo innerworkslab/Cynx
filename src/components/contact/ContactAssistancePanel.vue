@@ -21,7 +21,7 @@ const desks = [
       </div>
 
       <div class="mt-6 space-y-2.5">
-        <div class="flex items-start gap-3 bg-[#eef3ff] px-3 py-3.5">
+        <div class="info-tile flex items-start gap-3 bg-[#eef3ff] px-3 py-3.5 hover:bg-[#e6efff]">
           <span class="flex size-9 shrink-0 items-center justify-center bg-[#0d3a73] text-[#a3e8f2]"><PhoneCall class="size-4" aria-hidden="true" /></span>
           <div class="min-w-0">
             <p class="font-mono text-[10px] font-semibold uppercase tracking-[0.07em] text-[#5d7190]">Voice Hotline &amp; WhatsApp</p>
@@ -30,7 +30,7 @@ const desks = [
           </div>
         </div>
 
-        <div class="flex items-start gap-3 bg-[#eef3ff] px-3 py-3.5">
+        <div class="info-tile flex items-start gap-3 bg-[#eef3ff] px-3 py-3.5 hover:bg-[#e6efff]">
           <span class="flex size-9 shrink-0 items-center justify-center bg-[#0d3a73] text-[#a3e8f2]"><Mail class="size-4" aria-hidden="true" /></span>
           <div class="min-w-0">
             <p class="font-mono text-[10px] font-semibold uppercase tracking-[0.07em] text-[#5d7190]">Corporate RFP &amp; General Mail</p>
@@ -39,7 +39,7 @@ const desks = [
           </div>
         </div>
 
-        <div class="flex items-start gap-3 bg-[#eef3ff] px-3 py-3.5">
+        <div class="info-tile flex items-start gap-3 bg-[#eef3ff] px-3 py-3.5 hover:bg-[#e6efff]">
           <span class="flex size-9 shrink-0 items-center justify-center bg-[#0d3a73] text-[#a3e8f2]"><Globe2 class="size-4" aria-hidden="true" /></span>
           <div class="min-w-0">
             <p class="font-mono text-[10px] font-semibold uppercase tracking-[0.07em] text-[#5d7190]">Enterprise Web Node</p>
@@ -48,7 +48,7 @@ const desks = [
           </div>
         </div>
 
-        <div class="flex items-start gap-3 bg-[#eef3ff] px-3 py-3.5">
+        <div class="info-tile flex items-start gap-3 bg-[#eef3ff] px-3 py-3.5 hover:bg-[#e6efff]">
           <span class="flex size-9 shrink-0 items-center justify-center bg-[#dceaff] text-[#1764a5]"><Clock3 class="size-4" aria-hidden="true" /></span>
           <div class="min-w-0">
             <p class="font-mono text-[10px] font-semibold uppercase tracking-[0.07em] text-[#5d7190]">Consulting Operational Hours</p>
@@ -71,7 +71,7 @@ const desks = [
 
       <ul class="mt-5 space-y-2.5">
         <li v-for="desk in desks" :key="desk.label">
-          <a :href="`mailto:${desk.email}?subject=${encodeURIComponent(desk.subject)}`" class="flex min-w-0 items-center justify-between gap-3 bg-[#0c3d75] px-3 py-3 transition-colors hover:bg-[#15518e] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#8be4eb]">
+          <a :href="`mailto:${desk.email}?subject=${encodeURIComponent(desk.subject)}`" class="info-tile flex min-w-0 items-center justify-between gap-3 bg-[#0c3d75] px-3 py-3 hover:bg-[#15518e] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#8be4eb]">
             <span class="flex min-w-0 items-start gap-2.5">
               <component :is="desk.icon" class="mt-0.5 size-4 shrink-0 text-[#8be4eb]" aria-hidden="true" />
               <span class="min-w-0">

@@ -37,7 +37,7 @@ const systems = [
     </div>
 
     <ul class="mt-6 space-y-3">
-      <li v-for="system in systems" :key="system.title" class="flex min-w-0 items-center gap-3 bg-[#153e70] px-4 py-3 sm:px-5 sm:py-4">
+      <li v-for="system in systems" :key="system.title" class="info-tile flex min-w-0 items-center gap-3 bg-[#153e70] px-4 py-3 hover:bg-[#1a4a81] sm:px-5 sm:py-4">
         <component :is="system.icon" class="size-5 shrink-0 text-[#68e5e7]" :stroke-width="1.7" aria-hidden="true" />
         <div class="min-w-0 flex-1">
           <p class="text-[12px] leading-[1.25] font-semibold text-white sm:text-[13px]">{{ system.title }}</p>

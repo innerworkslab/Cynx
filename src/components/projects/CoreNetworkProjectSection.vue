@@ -14,14 +14,14 @@ const specs = [
 </script>
 
 <template>
-  <section id="core-network-project" aria-labelledby="core-network-project-title" class="scroll-mt-20 bg-[#f8faff] py-20 sm:py-24 lg:py-28">
-    <div class="mx-auto w-full max-w-[1440px] px-5 sm:px-8 lg:px-12">
+  <section id="core-network-project" aria-labelledby="core-network-project-title" class="scroll-mt-20 bg-[#f8faff] py-16 sm:py-20 lg:py-24">
+    <div class="mx-auto w-full max-w-[1360px] px-5 sm:px-8 lg:px-10">
       <div class="grid gap-5 sm:grid-cols-[minmax(0,1fr)_minmax(0,1fr)] sm:items-end lg:gap-14">
         <div>
           <p class="font-mono text-[10px] font-bold uppercase tracking-[0.16em] text-[#225a91]">02 / Core Architecture <span class="ml-2 inline-block h-px w-10 align-middle bg-[#1764a5]" aria-hidden="true"></span></p>
           <h2 id="core-network-project-title" class="mt-3 text-[clamp(2rem,3.2vw,3.1rem)] font-bold leading-[1.1] tracking-[-0.045em] text-[#17365f]">Core Network Infrastructure</h2>
         </div>
-        <p class="max-w-[650px] text-[14px] leading-[1.6] text-[#485668] sm:text-[15px]">CyNetX has successfully designed, deployed and provided comprehensive Core Network Infrastructure solutions for commercial towers, enterprise headquarters, and high-density industrial sites across Myanmar.</p>
+        <p class="max-w-[650px] text-[15px] leading-[1.6] text-[#485668] sm:text-[16px]">CyNetX has successfully designed, deployed and provided comprehensive Core Network Infrastructure solutions for commercial towers, enterprise headquarters, and high-density industrial sites across Myanmar.</p>
       </div>
 
       <article class="mt-9 grid overflow-hidden rounded-[10px] border border-[#e5ebf4] bg-white shadow-[0_4px_12px_rgba(28,56,91,0.08)] lg:grid-cols-[minmax(0,0.42fr)_minmax(0,0.58fr)]">

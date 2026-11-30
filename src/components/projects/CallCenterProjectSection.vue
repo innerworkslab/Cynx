@@ -44,12 +44,12 @@ const capabilities = [
 </script>
 
 <template>
-  <section id="call-center-project" aria-labelledby="call-center-project-title" class="scroll-mt-20 bg-[#fcfdff] py-20 sm:py-24 lg:py-28">
-    <div class="mx-auto w-full max-w-[1440px] px-5 sm:px-8 lg:px-12">
+  <section id="call-center-project" aria-labelledby="call-center-project-title" class="scroll-mt-20 bg-[#fcfdff] py-16 sm:py-20 lg:py-24">
+    <div class="mx-auto w-full max-w-[1360px] px-5 sm:px-8 lg:px-10">
       <div class="max-w-[920px]">
         <p class="font-mono text-[10px] font-bold uppercase tracking-[0.16em] text-[#225a91]">03 / Telephony &amp; Collaboration <span class="ml-2 inline-block h-px w-10 align-middle bg-[#1764a5]" aria-hidden="true"></span></p>
         <h2 id="call-center-project-title" class="mt-3 text-[clamp(2rem,3.2vw,3.1rem)] font-bold leading-[1.1] tracking-[-0.045em] text-[#17365f]">Call Center &amp; Unified Communications</h2>
-        <p class="mt-3 max-w-[790px] text-[14px] leading-[1.6] text-[#485668] sm:text-[15px]">CyNetX has designed, deployed and provided Call Center &amp; Unified Communications systems for multiple financial, corporate, and customer service organizations across Myanmar.</p>
+        <p class="mt-3 max-w-[790px] text-[15px] leading-[1.6] text-[#485668] sm:text-[16px]">CyNetX has designed, deployed and provided Call Center &amp; Unified Communications systems for multiple financial, corporate, and customer service organizations across Myanmar.</p>
       </div>
 
       <article class="mt-9 grid overflow-hidden rounded-[10px] border border-[#e5ebf4] bg-white shadow-[0_4px_12px_rgba(28,56,91,0.08)] lg:grid-cols-[minmax(0,0.42fr)_minmax(0,0.58fr)]">
@@ -88,10 +88,10 @@ const capabilities = [
       </article>
 
       <div class="mt-6 grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
-        <article v-for="capability in capabilities" :key="capability.title" class="flex min-w-0 flex-col rounded-[5px] bg-[#eaf0ff] px-5 py-6 sm:px-6">
+        <article v-for="capability in capabilities" :key="capability.title" class="info-tile flex min-w-0 flex-col rounded-[5px] bg-[#eaf0ff] px-5 py-6 sm:px-6">
           <span class="flex size-10 items-center justify-center bg-[#0b315e] text-[#a6e7f2]"><component :is="capability.icon" class="size-5" :stroke-width="1.8" aria-hidden="true" /></span>
           <h3 class="mt-5 text-[19px] font-semibold leading-[1.17] tracking-[-0.035em] text-[#15345d]">{{ capability.title }}</h3>
-          <p class="mt-3 text-[12px] leading-[1.55] text-[#526174] sm:text-[13px]">{{ capability.description }}</p>
+          <p class="mt-3 text-[13px] leading-[1.55] text-[#526174] sm:text-[14px]">{{ capability.description }}</p>
           <a :href="capability.href" class="mt-auto inline-flex min-h-11 items-center gap-1.5 self-start pt-6 text-[11px] font-semibold text-[#17609a] hover:text-[#0b315b] focus-visible:rounded-sm focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#4a90d4]">{{ capability.action }} <ArrowRight class="size-3.5" aria-hidden="true" /></a>
         </article>
       </div>

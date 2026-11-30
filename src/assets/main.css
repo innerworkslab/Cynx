@@ -123,3 +123,29 @@
     @apply bg-background text-foreground;
   }
 }
+
+@keyframes hero-rise {
+  from { opacity: 0; transform: translateY(16px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes mark-appear {
+  from { opacity: 0; transform: translateY(8px) scale(.97); }
+  to { opacity: 1; transform: translateY(0) scale(1); }
+}
+
+.hero-enter { animation: hero-rise .7s ease-out both; }
+.hero-mark { animation: mark-appear .9s .12s ease-out both; }
+.service-card { transition: transform .25s ease, box-shadow .25s ease; }
+.service-card:hover { transform: translateY(-4px); box-shadow: 0 12px 28px rgba(20, 47, 85, .09); }
+.info-tile { transition: transform .25s ease, box-shadow .25s ease, background-color .25s ease; }
+.info-tile:hover { transform: translateY(-4px); box-shadow: 0 12px 28px rgba(20, 47, 85, .13); }
+.info-tile:focus-within { box-shadow: 0 0 0 2px #67bce6; }
+
+@media (prefers-reduced-motion: reduce) {
+  .hero-enter, .hero-mark { animation: none; }
+  .service-card { transition: none; }
+  .service-card:hover { transform: none; }
+  .info-tile { transition: none; }
+  .info-tile:hover { transform: none; }
+}
