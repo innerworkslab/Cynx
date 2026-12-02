@@ -33,7 +33,7 @@ const telemetryDetails = [
       <div class="min-w-0">
         <p class="font-mono text-[11px] font-bold uppercase tracking-[0.16em] text-[#225a91]">Enterprise Systems Matrix</p>
         <h2 id="technology-partner-title" class="mt-3 text-[clamp(2.1rem,3.2vw,3.2rem)] leading-[1.1] font-bold tracking-[-0.05em] text-[#173e72]">Your Technology Partner</h2>
-        <blockquote class="mt-8 border-l-2 border-[#bed1ec] pl-5 text-[16px] leading-[1.7] font-medium text-[#3d4c61] sm:text-[17px]">To securely and seamlessly accelerate the digital transformation and success of our partner businesses, we are committed to the following key objectives:</blockquote>
+        <blockquote id="our-mission" class="mt-8 scroll-mt-24 border-l-2 border-[#bed1ec] pl-5 text-[16px] leading-[1.7] font-medium text-[#3d4c61] sm:text-[17px]">To securely and seamlessly accelerate the digital transformation and success of our partner businesses, we are committed to the following key objectives:</blockquote>
         <div class="mt-8 flex items-start gap-3 bg-white px-5 py-5 text-[#15345d]">
           <ShieldCheck class="mt-0.5 size-5 shrink-0 text-[#225a91]" :stroke-width="1.8" aria-hidden="true" />
           <p class="text-[14px] leading-[1.55] font-semibold sm:text-[15px]">CyNetX stands as a trusted technology partner for organizations seeking reliable, secure and modern technology solutions.</p>

@@ -1,6 +1,5 @@
 <script setup lang="ts">
 import { Building2, Zap } from '@lucide/vue'
-import ProjectDeliveryMatrix from './ProjectDeliveryMatrix.vue'
 
 const proofPoints = [
   { label: 'Architecture Standard', value: 'Zero-Trust / L3' },
@@ -10,7 +9,7 @@ const proofPoints = [
 </script>
 
 <template>
-  <section aria-labelledby="projects-page-title" class="bg-[#fcfdff] py-16 sm:py-20 lg:py-24">
+  <section id="project-highlights" aria-labelledby="projects-page-title" class="scroll-mt-20 bg-[#fcfdff] py-16 sm:py-20 lg:py-24">
     <div class="mx-auto grid w-full max-w-[1360px] items-center gap-12 px-5 sm:px-8 lg:grid-cols-[minmax(0,1.25fr)_minmax(380px,0.9fr)] lg:gap-16 lg:px-10">
       <div class="min-w-0">
         <p class="inline-flex max-w-full items-center gap-2 bg-[#eaf1ff] px-2 py-1 font-mono text-[11px] font-semibold uppercase tracking-[0.12em] text-[#225a91]"><span class="size-1.5 shrink-0 rounded-full bg-[#71cde4]" aria-hidden="true"></span>Projects &amp; Clients / Track Record &amp; Field Delivery</p>
@@ -30,7 +29,9 @@ const proofPoints = [
         </dl>
       </div>
 
-      <ProjectDeliveryMatrix />
+      <div class="flex min-h-[230px] items-center justify-center sm:min-h-[290px] lg:min-h-[360px]">
+        <img src="/images/logo.png" alt="CyNetX" class="h-auto w-full max-w-[620px] object-contain" width="1060" height="648" fetchpriority="high" />
+      </div>
     </div>
   </section>
 </template>

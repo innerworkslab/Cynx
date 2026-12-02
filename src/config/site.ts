@@ -10,7 +10,7 @@ export const site = {
     address: ['Building E, Room 106, Pearl Condominium,', 'Kabar Aye Pagoda Road, Bahan Township,', 'Yangon, Myanmar'],
     portal: 'www.cynetx-mm.com',
     portalHref: 'https://www.cynetx-mm.com',
-    mapsHref: 'https://www.google.com/maps/search/?api=1&query=Pearl%20Condominium%20Building%20E%20Kabar%20Aye%20Pagoda%20Road%20Bahan%20Yangon%20Myanmar',
+    mapsHref: 'https://maps.app.goo.gl/XR7WPjH44p2eW7US8',
     hours: 'Mon–Sat · 08:30–17:30 (MMT)',
     desks: {
       noc: 'noc@cynetx-mm.com',
@@ -63,12 +63,29 @@ export const site = {
     },
   },
   navigation: [
-    { label: 'Home', href: '/' },
-    { label: 'About', href: '/about/' },
-    { label: 'Solutions', href: '/solutions/' },
-    { label: 'Products', href: '/products/' },
-    { label: 'Industries', href: '/#industries' },
-    { label: 'Projects', href: '/projects/' },
-    { label: 'Contact', href: '/contact/' },
+    { label: 'Home', href: '/', children: [
+      { label: 'Professional Services', href: '/#solutions' },
+      { label: 'Our Trusted Partners', href: '/#partners' },
+    ] },
+    { label: 'Solutions', href: '/solutions/', children: [
+      { label: 'Network Core Infrastructure & Engineering', href: '/solutions/#network-core' },
+      { label: 'Cybersecurity Solutions', href: '/solutions/#cybersecurity' },
+      { label: 'Call Center & Unified Communications', href: '/solutions/#communications' },
+      { label: 'IT Consultancy & Specialized Solutions', href: '/solutions/#consultancy' },
+      { label: 'Enterprise Technology Products', href: '/solutions/#technology-products' },
+    ] },
+    { label: 'About Us', href: '/about/', children: [
+      { label: 'Our Vision', href: '/about/#our-vision' },
+      { label: 'Our Mission', href: '/about/#our-mission' },
+      { label: 'Core Values', href: '/about/#values' },
+    ] },
+    { label: 'Projects', href: '/projects/', children: [
+      { label: 'Project Highlights', href: '/projects/#project-highlights' },
+      { label: 'Delivered Projects', href: '/projects/#delivered-projects' },
+    ] },
+    { label: 'Contact Us', href: '/contact/', children: [
+      { label: 'Send Us an Enquiry', href: '/contact/#contact-inquiry' },
+      { label: 'Visit Our Office', href: '/contact/#visit-office' },
+    ] },
   ],
 } as const

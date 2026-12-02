@@ -24,7 +24,7 @@ const specs = [
         <p class="max-w-[650px] text-[15px] leading-[1.6] text-[#485668] sm:text-[16px]">CyNetX has successfully designed, deployed and provided comprehensive Core Network Infrastructure solutions for commercial towers, enterprise headquarters, and high-density industrial sites across Myanmar.</p>
       </div>
 
-      <article class="mt-9 grid overflow-hidden rounded-[10px] border border-[#e5ebf4] bg-white shadow-[0_4px_12px_rgba(28,56,91,0.08)] lg:grid-cols-[minmax(0,0.42fr)_minmax(0,0.58fr)]">
+      <article id="delivered-projects" class="mt-9 grid scroll-mt-24 overflow-hidden rounded-[10px] border border-[#e5ebf4] bg-white shadow-[0_4px_12px_rgba(28,56,91,0.08)] lg:grid-cols-[minmax(0,0.42fr)_minmax(0,0.58fr)]">
         <div class="relative min-h-[390px] overflow-hidden bg-[#102f43] lg:min-h-[580px]">
           <img :src="site.projectImages.coreNetwork.src" :alt="site.projectImages.coreNetwork.alt" class="absolute inset-0 h-full w-full object-cover" loading="lazy" />
           <span class="absolute left-4 top-4 inline-flex items-center gap-1.5 bg-[#0a3d53]/95 px-2.5 py-1.5 font-mono text-[10px] font-bold uppercase tracking-[0.08em] text-[#9de9ec]"><span class="size-1.5 rounded-full bg-[#70dbe1]" aria-hidden="true"></span>Verified Deployment</span>

@@ -119,6 +119,9 @@
   * {
     @apply border-border outline-ring/50;
   }
+  html {
+    scroll-behavior: smooth;
+  }
   body {
     @apply bg-background text-foreground;
   }
@@ -141,11 +144,19 @@
 .info-tile { transition: transform .25s ease, box-shadow .25s ease, background-color .25s ease; }
 .info-tile:hover { transform: translateY(-4px); box-shadow: 0 12px 28px rgba(20, 47, 85, .13); }
 .info-tile:focus-within { box-shadow: 0 0 0 2px #67bce6; }
+.nav-dropdown-enter-active, .nav-dropdown-leave-active { transition: opacity .22s ease, scale .22s ease; transform-origin: top center; }
+.nav-dropdown-enter-from, .nav-dropdown-leave-to { opacity: 0; scale: .97; }
+.nav-mobile-enter-active, .nav-mobile-leave-active { transition: opacity .25s ease, transform .25s ease; }
+.nav-mobile-enter-from, .nav-mobile-leave-to { opacity: 0; transform: translateY(-8px); }
+.nav-accordion { display: grid; grid-template-rows: 0fr; opacity: 0; transition: grid-template-rows .3s ease, opacity .22s ease; }
+.nav-accordion.is-open { grid-template-rows: 1fr; opacity: 1; }
 
 @media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
   .hero-enter, .hero-mark { animation: none; }
   .service-card { transition: none; }
   .service-card:hover { transform: none; }
   .info-tile { transition: none; }
   .info-tile:hover { transform: none; }
+  .nav-dropdown-enter-active, .nav-dropdown-leave-active, .nav-mobile-enter-active, .nav-mobile-leave-active, .nav-accordion { transition: none; }
 }

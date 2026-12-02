@@ -9,7 +9,7 @@
           <span>Architecture &amp; Governance</span>
         </p>
         <h1 id="about-page-title" class="mt-8 max-w-[840px] text-[clamp(2.65rem,4vw,3.85rem)] leading-[1.07] font-bold tracking-[-0.055em] text-[#0c2d55] text-balance">Technology Expertise Built Around Reliability, Security and Business Needs</h1>
-        <blockquote class="mt-8 flex max-w-[820px] gap-3 text-[16px] leading-[1.65] font-medium text-[#3f4d61] sm:text-[17px]">
+        <blockquote id="our-vision" class="mt-8 flex max-w-[820px] scroll-mt-24 gap-3 text-[16px] leading-[1.65] font-medium text-[#3f4d61] sm:text-[17px]">
           <span class="-mt-3 shrink-0 text-[48px] leading-none font-serif text-[#c2d1e5]" aria-hidden="true">“</span>
           <p>To lead the nation in the IT Infrastructure and Cybersecurity sectors, establishing ourselves as the most reliable and Trusted Technology Partner for businesses.</p>
         </blockquote>

@@ -1,4 +1,5 @@
 <script setup lang="ts">
+import { MapPin } from '@lucide/vue'
 import { site } from '@/config/site'
 
 const footerGroups = [
@@ -23,6 +24,12 @@ const footerGroups = [
     ],
   },
 ]
+
+const socialLinks = [
+  { label: 'LinkedIn', href: 'https://www.linkedin.com/company/cynetx-company/' },
+  { label: 'Google Maps', href: site.contact.mapsHref },
+  { label: 'Facebook', href: 'https://www.facebook.com/profile.php?id=61579725115993' },
+]
 </script>
 
 <template>
@@ -44,12 +51,16 @@ const footerGroups = [
       </nav>
 
       <div>
-        <h2 class="font-mono text-[10px] font-bold uppercase tracking-[0.12em] text-[#8ee5f5]">Myanmar HQ</h2>
-        <address class="mt-3 text-[12px] leading-[1.55] not-italic">
-          <span v-for="line in site.contact.address" :key="line" class="block">{{ line }}</span>
-        </address>
-        <a :href="site.contact.phoneHref" class="mt-3 block font-mono text-[10px] font-semibold text-[#9ee9f8] hover:text-white">TEL: {{ site.contact.phone }}</a>
-        <a :href="`mailto:${site.contact.email}`" class="mt-1 block break-all font-mono text-[10px] font-semibold text-[#9ee9f8] hover:text-white">MAIL: {{ site.contact.email }}</a>
+        <h2 class="font-mono text-[10px] font-bold uppercase tracking-[0.12em] text-[#8ee5f5]">Social Media</h2>
+        <ul class="mt-4 flex flex-wrap items-center gap-2.5">
+          <li v-for="link in socialLinks" :key="link.label">
+            <a :href="link.href" :aria-label="`CyNetX on ${link.label}`" :title="link.label" target="_blank" rel="noopener noreferrer" class="inline-flex size-10 items-center justify-center rounded-[3px] bg-[#154579] text-[#a6e9f7] transition-colors duration-200 hover:bg-[#216396] hover:text-white focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white">
+              <svg v-if="link.label === 'LinkedIn'" class="size-[19px]" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.35V9h3.414v1.561h.049c.476-.9 1.637-1.85 3.37-1.85 3.601 0 4.268 2.37 4.268 5.455v6.286zM5.337 7.433a2.062 2.062 0 1 1 0-4.124 2.062 2.062 0 0 1 0 4.124zM7.119 20.452H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451c.978 0 1.778-.773 1.778-1.729V1.729C24 .774 23.2 0 22.222 0h.003z" /></svg>
+              <MapPin v-else-if="link.label === 'Google Maps'" class="size-[19px]" :stroke-width="1.8" aria-hidden="true" />
+              <svg v-else class="size-[19px]" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M24 12.073C24 5.405 18.627 0 12 0S0 5.405 0 12.073C0 18.099 4.388 23.094 10.125 24v-8.438H7.078v-3.489h3.047V9.413c0-3.024 1.792-4.697 4.533-4.697 1.312 0 2.686.235 2.686.235v2.97H15.83c-1.49 0-1.952.931-1.952 1.887v2.265h3.328l-.532 3.489h-2.796V24C19.612 23.094 24 18.099 24 12.073z" /></svg>
+            </a>
+          </li>
+        </ul>
       </div>
     </div>
 
