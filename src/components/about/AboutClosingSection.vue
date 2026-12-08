@@ -5,12 +5,16 @@ import { site } from '@/config/site'
 
 <template>
   <section aria-labelledby="about-closing-title">
-    <div class="bg-[#082d5d] px-5 py-16 text-white sm:px-8 sm:py-20 lg:py-20">
-      <div class="mx-auto flex w-full max-w-[1360px] flex-col gap-9 lg:flex-row lg:items-center lg:justify-between lg:gap-12 lg:px-10">
+    <div class="section-space bg-[#082d5d] text-white">
+      <div class="site-container flex flex-col gap-8 lg:flex-row lg:items-center lg:justify-between lg:gap-12">
         <div class="max-w-[820px]">
           <p class="inline-flex items-center gap-2 font-mono text-[11px] font-bold uppercase tracking-[0.16em] text-[#9ce9ec]"><span class="size-1.5 rounded-full bg-[#80e2df]" aria-hidden="true"></span>Enterprise Collaboration</p>
           <h2 id="about-closing-title" class="mt-3 max-w-[760px] text-[clamp(2rem,3.1vw,3rem)] leading-[1.08] font-bold tracking-[-0.045em]">Technology Partnerships Built for the Long Term</h2>
           <p class="mt-4 max-w-[730px] text-[16px] leading-[1.65] text-[#b9c9de]">CyNetX combines engineering expertise, modern technology and professional services to help organizations build stable, secure and reliable technology environments.</p>
+          <div class="mt-5 flex flex-wrap gap-2" aria-label="Technology partners">
+            <span class="rounded-[2px] border border-[#416b99] bg-[#184775] px-3 py-1.5 text-[12px] font-semibold text-[#d8ecf9]">Yealink</span>
+            <span class="rounded-[2px] border border-[#416b99] bg-[#184775] px-3 py-1.5 text-[12px] font-semibold text-[#d8ecf9]">Synology</span>
+          </div>
         </div>
         <div class="flex shrink-0 flex-col gap-3 sm:flex-row">
           <a href="/contact/#contact-inquiry" class="inline-flex min-h-11 items-center justify-center gap-2 rounded-[2px] bg-[#a7f3ff] px-5 py-3 text-[12px] font-semibold text-[#092f58] transition-colors hover:bg-[#c8f8ff] focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-white"><MessageSquareText class="size-4" aria-hidden="true" />Talk to Our Experts</a>
@@ -20,7 +24,7 @@ import { site } from '@/config/site'
     </div>
 
     <div class="bg-white">
-      <div class="mx-auto grid w-full max-w-[1360px] gap-5 px-5 py-6 sm:grid-cols-2 sm:px-8 lg:grid-cols-4 lg:gap-8 lg:px-10 lg:py-7">
+      <div class="grid gap-5 py-6 sm:grid-cols-2 lg:grid-cols-4 lg:gap-8 lg:py-7 site-container">
         <div class="min-w-0">
           <p class="font-mono text-[10px] font-bold uppercase tracking-[0.12em] text-[#17609a]">Enterprise Entity</p>
           <p class="mt-2 text-[14px] font-semibold text-[#15345d]">CyNetX Co., Ltd.</p>

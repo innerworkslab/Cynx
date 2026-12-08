@@ -42,8 +42,8 @@ const pillars = [
 </script>
 
 <template>
-  <section id="client-sectors" aria-labelledby="client-sectors-title" class="scroll-mt-20 bg-[#f8faff] py-16 sm:py-20 lg:py-24">
-    <div class="mx-auto w-full max-w-[1360px] px-5 sm:px-8 lg:px-10">
+  <section id="client-sectors" aria-labelledby="client-sectors-title" class="scroll-mt-20 bg-[#f8faff] section-space">
+    <div class="site-container">
       <div class="grid gap-5 sm:grid-cols-2 sm:items-end lg:gap-14">
         <div>
           <p class="font-mono text-[10px] font-bold uppercase tracking-[0.16em] text-[#225a91]">07 / Client Archetypes <span class="ml-2 inline-block h-px w-10 align-middle bg-[#1764a5]" aria-hidden="true"></span></p>
@@ -52,7 +52,7 @@ const pillars = [
         <p class="max-w-[650px] text-[15px] leading-[1.6] text-[#485668] sm:text-[16px]">CyNetX operates with strict confidentiality and security protocols for its client base. Our deployments span three foundational pillars across the private and public landscape.</p>
       </div>
 
-      <div class="mt-9 grid gap-5 md:grid-cols-3">
+      <div class="section-content-gap grid gap-5 md:grid-cols-3">
         <article v-for="pillar in pillars" :key="pillar.number" class="info-tile flex min-w-0 flex-col rounded-[5px] bg-white px-5 py-6 shadow-[0_1px_2px_rgba(26,56,95,0.035)] sm:px-6 sm:py-7">
           <div class="flex items-start justify-between gap-3 text-[#1764a5]">
             <span class="font-mono text-[10px] font-bold uppercase tracking-[0.12em]">Pillar {{ pillar.number }}</span>

@@ -9,8 +9,8 @@ const proofPoints = [
 </script>
 
 <template>
-  <section id="project-highlights" aria-labelledby="projects-page-title" class="scroll-mt-20 bg-[#fcfdff] py-16 sm:py-20 lg:py-24">
-    <div class="mx-auto grid w-full max-w-[1360px] items-center gap-12 px-5 sm:px-8 lg:grid-cols-[minmax(0,1.25fr)_minmax(380px,0.9fr)] lg:gap-16 lg:px-10">
+  <section id="project-highlights" aria-labelledby="projects-page-title" class="scroll-mt-20 bg-[#fcfdff] section-space">
+    <div class="grid items-center gap-12 lg:grid-cols-[minmax(0,1.25fr)_minmax(380px,0.9fr)] lg:gap-16 site-container">
       <div class="min-w-0">
         <p class="inline-flex max-w-full items-center gap-2 bg-[#eaf1ff] px-2 py-1 font-mono text-[11px] font-semibold uppercase tracking-[0.12em] text-[#225a91]"><span class="size-1.5 shrink-0 rounded-full bg-[#71cde4]" aria-hidden="true"></span>Projects &amp; Clients / Track Record &amp; Field Delivery</p>
         <h1 id="projects-page-title" class="mt-8 max-w-[800px] text-[clamp(2.7rem,4.7vw,4.65rem)] font-bold leading-[1.04] tracking-[-0.05em] text-[#0c2d55]">Proven Technology Experience Across Complex Environments</h1>
@@ -29,8 +29,8 @@ const proofPoints = [
         </dl>
       </div>
 
-      <div class="flex min-h-[230px] items-center justify-center sm:min-h-[290px] lg:min-h-[360px]">
-        <img src="/images/logo.png" alt="CyNetX" class="h-auto w-full max-w-[620px] object-contain" width="1060" height="648" fetchpriority="high" />
+      <div class="hero-mark min-w-0 overflow-hidden rounded-[8px] bg-[#eaf1f8] shadow-[0_14px_32px_rgba(12,45,85,0.13)]">
+        <img src="/images/project-enterprise-ai-illustrative.png" alt="Illustration of enterprise IT specialists reviewing network and security operations" class="aspect-[4/3] h-full w-full object-cover" width="1448" height="1086" fetchpriority="high" />
       </div>
     </div>
   </section>

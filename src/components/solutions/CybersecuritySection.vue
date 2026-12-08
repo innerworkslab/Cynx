@@ -27,14 +27,14 @@ const services = [
 </script>
 
 <template>
-  <section id="cybersecurity" aria-labelledby="cybersecurity-title" class="bg-[#082d5d] py-16 text-white sm:py-20 lg:py-24">
-    <div class="mx-auto w-full max-w-[1360px] px-5 sm:px-8 lg:px-10">
+  <section id="cybersecurity" aria-labelledby="cybersecurity-title" class="bg-[#082d5d] text-white section-space">
+    <div class="site-container">
       <div class="max-w-[830px]">
           <h2 id="cybersecurity-title" class="mt-3 text-[clamp(2rem,3.2vw,3.1rem)] leading-[1.1] font-bold tracking-[-0.045em]">Cybersecurity Solutions</h2>
           <p class="mt-3 max-w-[800px] text-[16px] leading-[1.6] text-[#c0d2e5]">CyNetX deploys modern firewalls and advanced security systems to safeguard critical business data and network infrastructure against cyber threats. We deliver deterministic perimeter hardening, targeted data egress control, and 24/7 hardware monitoring.</p>
         </div>
 
-      <div class="mt-9 grid gap-5 lg:grid-cols-3 lg:gap-6">
+      <div class="section-content-gap grid gap-5 lg:grid-cols-3 lg:gap-6">
         <article v-for="service in services" :key="service.title" class="info-tile flex min-w-0 flex-col border-t border-[#73b6dc] bg-[#163f74] px-5 py-6 hover:bg-[#1b4b85] sm:px-6 sm:py-7">
           <div class="flex items-center justify-between gap-3">
             <component :is="service.icon" class="size-6 shrink-0 text-[#b9eaf1]" :stroke-width="1.8" aria-hidden="true" />

@@ -44,15 +44,15 @@ const capabilities = [
 </script>
 
 <template>
-  <section id="call-center-project" aria-labelledby="call-center-project-title" class="scroll-mt-20 bg-[#fcfdff] py-16 sm:py-20 lg:py-24">
-    <div class="mx-auto w-full max-w-[1360px] px-5 sm:px-8 lg:px-10">
+  <section id="call-center-project" aria-labelledby="call-center-project-title" class="scroll-mt-20 bg-[#fcfdff] section-space">
+    <div class="site-container">
       <div class="max-w-[920px]">
         <p class="font-mono text-[10px] font-bold uppercase tracking-[0.16em] text-[#225a91]">03 / Telephony &amp; Collaboration <span class="ml-2 inline-block h-px w-10 align-middle bg-[#1764a5]" aria-hidden="true"></span></p>
         <h2 id="call-center-project-title" class="mt-3 text-[clamp(2rem,3.2vw,3.1rem)] font-bold leading-[1.1] tracking-[-0.045em] text-[#17365f]">Call Center &amp; Unified Communications</h2>
         <p class="mt-3 max-w-[790px] text-[15px] leading-[1.6] text-[#485668] sm:text-[16px]">CyNetX has designed, deployed and provided Call Center &amp; Unified Communications systems for multiple financial, corporate, and customer service organizations across Myanmar.</p>
       </div>
 
-      <article class="mt-9 grid overflow-hidden rounded-[10px] border border-[#e5ebf4] bg-white shadow-[0_4px_12px_rgba(28,56,91,0.08)] lg:grid-cols-[minmax(0,0.42fr)_minmax(0,0.58fr)]">
+      <article class="section-content-gap grid overflow-hidden rounded-[10px] border border-[#e5ebf4] bg-white shadow-[0_4px_12px_rgba(28,56,91,0.08)] lg:grid-cols-[minmax(0,0.42fr)_minmax(0,0.58fr)]">
         <div class="relative min-h-[390px] overflow-hidden bg-[#183750] lg:min-h-[580px]">
           <img :src="site.projectImages.callCenter.src" :alt="site.projectImages.callCenter.alt" class="absolute inset-0 h-full w-full object-cover" loading="lazy" />
           <span class="absolute left-4 top-4 inline-flex items-center gap-1.5 bg-[#0a3d53]/95 px-2.5 py-1.5 font-mono text-[10px] font-bold uppercase tracking-[0.08em] text-[#9de9ec]"><span class="size-1.5 rounded-full bg-[#70dbe1]" aria-hidden="true"></span>Live Projects Telephony</span>

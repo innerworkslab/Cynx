@@ -11,13 +11,15 @@ const partners = [
   { name: 'HIKVISION', specialty: 'Physical Security' },
   { name: 'RUIJIE', specialty: 'Enterprise Wi-Fi' },
   { name: 'YEASTAR', specialty: 'VoIP & Telephony' },
-  { name: 'NETAPP', specialty: 'Storage Fabrics' },
+  { name: 'NetApp', specialty: 'Storage Fabrics' },
+  { name: 'Yealink', specialty: 'Unified Communications' },
+  { name: 'Synology', specialty: 'Network Storage' },
 ]
 </script>
 
 <template>
-  <section id="partners" aria-labelledby="partners-title" class="scroll-mt-20 bg-[#f8f9fb] py-16 sm:py-20 lg:py-16">
-    <div class="mx-auto w-full max-w-[1360px] px-5 sm:px-8 lg:px-10">
+  <section id="partners" aria-labelledby="partners-title" class="scroll-mt-20 bg-[#f8f9fb] section-space">
+    <div class="site-container">
       <div class="mx-auto max-w-[760px] text-center">
         <p class="font-mono text-[11px] font-bold uppercase tracking-[0.16em] text-[#225a91]">Our Technology Partners</p>
         <h2 id="partners-title" class="mt-2 text-[clamp(2rem,3.1vw,3rem)] leading-[1.08] font-bold tracking-[-0.045em] text-[#17365f]">
@@ -26,7 +28,7 @@ const partners = [
         <p class="mx-auto mt-4 max-w-[650px] text-[15px] leading-[1.6] text-[#566579] sm:text-[16px]">CyNetX works with globally recognized technology brands to deliver enterprise IT infrastructure, cybersecurity, servers, networking and communications solutions.</p>
       </div>
 
-      <ul class="mt-9 grid grid-cols-2 gap-3 sm:grid-cols-3 lg:grid-cols-5 lg:gap-4">
+      <ul class="section-content-gap grid grid-cols-2 gap-3 sm:grid-cols-3 lg:grid-cols-4 lg:gap-4 xl:grid-cols-6">
         <li v-for="partner in partners" :key="partner.name" class="service-card flex min-h-[94px] min-w-0 flex-col items-center justify-center rounded-[3px] border border-[#eef2f8] bg-white px-3 py-4 text-center shadow-[0_1px_2px_rgba(26,56,95,0.025)]">
           <h3 class="text-[16px] leading-[1.2] font-bold tracking-[-0.025em] text-[#17365f] sm:text-[18px]">{{ partner.name }}</h3>
           <p class="mt-1.5 font-mono text-[9px] leading-[1.35] tracking-[0.02em] text-[#49586d] sm:text-[10px]">{{ partner.specialty }}</p>

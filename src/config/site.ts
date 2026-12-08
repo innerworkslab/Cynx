@@ -1,10 +1,10 @@
 export const site = {
   name: 'CyNetX',
   contact: {
-    phone: '+95 9 773 116 777',
-    phoneHref: 'tel:+959773116777',
+    phone: '+95 9 771 316 777',
+    phoneHref: 'tel:+959771316777',
     email: 'info@cynetx-mm.com',
-    location: 'Bahan, Yangon, Myanmar',
+    location: 'Building E, Room 106, Pearl Condominium, Kabar Aye Pagoda Road, Bahan Township, Yangon, Myanmar',
     headquarters: 'Pearl Condo, Bahan, Yangon',
     shortHeadquarters: 'Pearl Condominium, Yangon',
     address: ['Building E, Room 106, Pearl Condominium,', 'Kabar Aye Pagoda Road, Bahan Township,', 'Yangon, Myanmar'],

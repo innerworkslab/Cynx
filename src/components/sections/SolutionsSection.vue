@@ -34,8 +34,8 @@ const services = [
 </script>
 
 <template>
-  <section id="solutions" aria-labelledby="solutions-title" class="scroll-mt-20 bg-[#f7f8fa] py-20 sm:py-24 lg:py-28">
-    <div class="mx-auto w-full max-w-[1360px] px-5 sm:px-8 lg:px-10">
+  <section id="solutions" aria-labelledby="solutions-title" class="scroll-mt-20 bg-[#f7f8fa] section-space">
+    <div class="site-container">
       <div class="flex flex-col gap-5 sm:flex-row sm:items-end sm:justify-between">
         <div class="max-w-[760px]">
           <p class="font-mono text-[11px] font-bold uppercase tracking-[0.16em] text-[#2863a0]">Our Solutions</p>
@@ -45,7 +45,7 @@ const services = [
         <a href="/solutions/" class="inline-flex shrink-0 self-start text-[13px] font-semibold text-[#15558c] transition-colors hover:text-[#0b315b] focus-visible:rounded-sm focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#4a90d4] sm:mb-2 sm:self-auto">Explore All Solutions</a>
       </div>
 
-      <div id="solution-grid" class="mt-10 grid scroll-mt-24 gap-4 sm:grid-cols-2 lg:grid-cols-4 lg:gap-5">
+      <div id="solution-grid" class="section-content-gap grid scroll-mt-24 gap-4 sm:grid-cols-2 lg:grid-cols-4 lg:gap-5">
         <article v-for="service in services" :key="service.title" class="service-card flex min-w-0 flex-col rounded-[4px] bg-white px-6 py-7 shadow-[0_2px_12px_rgba(20,47,85,0.025)] sm:min-h-[410px] lg:min-h-[470px] xl:min-h-[440px]">
           <span class="flex size-12 items-center justify-center rounded-[3px] bg-[#eaf0fc] text-[#2869ab]">
             <component :is="service.icon" class="size-5" :stroke-width="1.8" aria-hidden="true" />

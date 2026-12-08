@@ -46,8 +46,8 @@ const categories = [
 </script>
 
 <template>
-  <section id="networking-products" aria-labelledby="networking-products-title" class="scroll-mt-20 bg-[#f3f6ff] py-20 sm:py-24 lg:py-28">
-    <div class="mx-auto w-full max-w-[1440px] px-5 sm:px-8 lg:px-12">
+  <section id="networking-products" aria-labelledby="networking-products-title" class="scroll-mt-20 bg-[#f3f6ff] section-space">
+    <div class="site-container">
       <div class="flex flex-col gap-5 sm:flex-row sm:items-end sm:justify-between">
         <div class="max-w-[750px]">
           <p class="font-mono text-[10px] font-bold uppercase tracking-[0.18em] text-[#225a91]">02. Core &amp; Campus Connectivity</p>
@@ -60,7 +60,7 @@ const categories = [
         </div>
       </div>
 
-      <article class="mt-10 grid overflow-hidden rounded-[4px] border border-[#e7edf9] bg-white shadow-[0_1px_2px_rgba(26,56,95,0.035)] lg:grid-cols-[minmax(0,0.8fr)_minmax(0,1.2fr)]">
+      <article class="section-content-gap grid overflow-hidden rounded-[4px] border border-[#e7edf9] bg-white shadow-[0_1px_2px_rgba(26,56,95,0.035)] lg:grid-cols-[minmax(0,0.8fr)_minmax(0,1.2fr)]">
         <div class="flex min-w-0 flex-col justify-center px-5 py-7 sm:px-7 lg:px-9">
           <p class="inline-flex self-start items-center gap-1.5 bg-[#edf3ff] px-2 py-1 font-mono text-[10px] font-bold uppercase tracking-[0.1em] text-[#315a8a]"><span class="size-1.5 rounded-full bg-[#58b7d4]" aria-hidden="true"></span>Switch Architecture</p>
           <h3 class="mt-4 max-w-[490px] text-[clamp(1.5rem,2.1vw,2rem)] leading-[1.15] font-semibold tracking-[-0.035em] text-[#15345d]">48-Port L3 Managed Aggregation Switch with 10G/40G Uplinks</h3>

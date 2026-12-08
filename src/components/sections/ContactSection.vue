@@ -29,7 +29,7 @@ const contactItems = [
     </div>
 
     <div class="bg-white">
-      <div class="mx-auto grid w-full max-w-[1360px] gap-x-5 gap-y-5 px-5 py-5 sm:grid-cols-2 sm:px-8 lg:grid-cols-4 lg:px-10 lg:py-6">
+      <div class="grid gap-x-5 gap-y-5 py-5 sm:grid-cols-2 lg:grid-cols-4 lg:py-6 site-container">
         <div v-for="item in contactItems" :key="item.label" class="flex min-w-0 items-center gap-3">
           <span class="flex size-9 shrink-0 items-center justify-center bg-[#edf3ff] text-[#1764a5]"><component :is="item.icon" class="size-4" :stroke-width="1.8" aria-hidden="true" /></span>
           <div class="min-w-0">

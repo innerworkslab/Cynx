@@ -47,6 +47,11 @@
 }
 
 :root {
+  /* 4px-based layout scale: 20/32/40px gutters and 64/80/96px section padding. */
+  --site-content-width: 85rem;
+  --site-gutter: 1.25rem;
+  --site-section-space: 4rem;
+  --site-content-gap: 2rem;
   --radius: 0.625rem;
   --background: oklch(1 0 0);
   --foreground: oklch(0.145 0 0);
@@ -79,6 +84,36 @@
   --sidebar-accent-foreground: oklch(0.205 0 0);
   --sidebar-border: oklch(0.922 0 0);
   --sidebar-ring: oklch(0.708 0 0);
+}
+
+@media (min-width: 40rem) {
+  :root {
+    --site-gutter: 2rem;
+    --site-section-space: 5rem;
+    --site-content-gap: 2.5rem;
+  }
+}
+
+@media (min-width: 64rem) {
+  :root {
+    --site-gutter: 2.5rem;
+    --site-section-space: 6rem;
+  }
+}
+
+.site-container {
+  width: 100%;
+  max-width: var(--site-content-width);
+  margin-inline: auto;
+  padding-inline: var(--site-gutter);
+}
+
+.section-space {
+  padding-block: var(--site-section-space);
+}
+
+.section-content-gap {
+  margin-top: var(--site-content-gap);
 }
 
 .dark {
@@ -121,6 +156,9 @@
   }
   html {
     scroll-behavior: smooth;
+  }
+  main [id] {
+    scroll-margin-top: 9rem;
   }
   body {
     @apply bg-background text-foreground;

@@ -43,8 +43,8 @@ const appliances = [
 </script>
 
 <template>
-  <section id="security-appliances" aria-labelledby="security-appliances-title" class="scroll-mt-20 bg-[#002d2d] py-20 text-white sm:py-24 lg:py-28">
-    <div class="mx-auto w-full max-w-[1440px] px-5 sm:px-8 lg:px-12">
+  <section id="security-appliances" aria-labelledby="security-appliances-title" class="scroll-mt-20 bg-[#002d2d] text-white section-space">
+    <div class="site-container">
       <div class="flex flex-col gap-5 sm:flex-row sm:items-end sm:justify-between">
         <div class="max-w-[790px]">
           <p class="font-mono text-[10px] font-bold uppercase tracking-[0.18em] text-[#84e3e1]">03. Perimeter &amp; Cyber Defense Hardware</p>
@@ -54,7 +54,7 @@ const appliances = [
         <p class="inline-flex shrink-0 items-center gap-2 self-start border border-[#10565d] bg-[#03464a] px-3 py-2 font-mono text-[10px] font-semibold uppercase tracking-[0.08em] text-[#91f0e5] sm:mb-1 sm:self-auto"><Fingerprint class="size-3.5" aria-hidden="true" />Zero-Tolerance Packet Loss SLA</p>
       </div>
 
-      <article class="mt-10 grid overflow-hidden rounded-[4px] border border-[#0b5264] bg-[#073a49] p-4 lg:grid-cols-[minmax(0,1.45fr)_minmax(0,0.9fr)] lg:items-stretch">
+      <article class="section-content-gap grid overflow-hidden rounded-[4px] border border-[#0b5264] bg-[#073a49] p-4 lg:grid-cols-[minmax(0,1.45fr)_minmax(0,0.9fr)] lg:items-stretch">
         <div class="min-h-[250px] overflow-hidden bg-[#061c2b]">
           <img :src="site.productImages.securityAppliance.src" :alt="site.productImages.securityAppliance.alt" class="h-full min-h-[250px] w-full object-cover" loading="lazy" />
         </div>

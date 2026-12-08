@@ -10,8 +10,8 @@ const assurances = [
 </script>
 
 <template>
-  <section aria-labelledby="products-page-title" class="bg-[#fcfdff] py-20 sm:py-24 lg:py-28">
-    <div class="mx-auto grid w-full max-w-[1440px] items-center gap-12 px-5 sm:px-8 lg:grid-cols-[minmax(0,1.35fr)_minmax(370px,0.95fr)] lg:gap-14 lg:px-12">
+  <section aria-labelledby="products-page-title" class="bg-[#fcfdff] section-space">
+    <div class="grid items-center gap-12 lg:grid-cols-[minmax(0,1.35fr)_minmax(370px,0.95fr)] lg:gap-14 site-container">
       <div class="min-w-0">
         <p class="inline-flex max-w-full items-center gap-2 bg-[#eaf1ff] px-2 py-1 font-mono text-[10px] font-semibold uppercase tracking-[0.12em] text-[#225a91]"><span class="size-1.5 shrink-0 rounded-full bg-[#71cde4]" aria-hidden="true"></span>Our Technology Portfolio / Enterprise Hardware &amp; Deployment</p>
         <h1 id="products-page-title" class="mt-8 text-[clamp(2.8rem,4.8vw,4.7rem)] leading-[1.04] font-bold tracking-[-0.05em] text-[#0c2d55]"><span class="block">Enterprise</span><span class="block">Technology <span class="text-[#1764a5]">Products</span></span></h1>

@@ -24,15 +24,15 @@ const industries = [
 </script>
 
 <template>
-  <section id="industries" aria-labelledby="industries-title" class="scroll-mt-20 bg-[#eef3ff] py-16 sm:py-20 lg:py-24">
-    <div class="mx-auto w-full max-w-[1360px] px-5 sm:px-8 lg:px-10">
+  <section id="industries" aria-labelledby="industries-title" class="scroll-mt-20 bg-[#eef3ff] section-space">
+    <div class="site-container">
       <div class="mx-auto max-w-[900px] text-center">
         <p class="font-mono text-[11px] font-bold uppercase tracking-[0.16em] text-[#225a91]">Our Valued Clients</p>
         <h2 id="industries-title" class="mt-2 text-[clamp(2rem,3.1vw,3rem)] leading-[1.08] font-bold tracking-[-0.045em] text-[#17365f]">Trusted Across Multiple Industries</h2>
         <p class="mx-auto mt-3 max-w-[840px] text-[15px] leading-[1.6] text-[#566579] sm:text-[16px]">CyNetX has designed, deployed and provided continuous technology solutions and engineering services for organizations across enterprise, communications and public-sector environments.</p>
       </div>
 
-      <div class="mt-9 grid gap-4 md:grid-cols-3 lg:gap-5">
+      <div class="section-content-gap grid gap-4 md:grid-cols-3 lg:gap-5">
         <article v-for="industry in industries" :key="industry.title" class="service-card flex min-w-0 flex-col rounded-[4px] bg-white px-6 py-6 shadow-[0_1px_0_rgba(28,65,110,0.03)] sm:px-7 sm:py-7 md:min-h-[240px]">
           <div class="flex items-start gap-2.5">
             <component :is="industry.icon" class="mt-0.5 size-6 shrink-0 text-[#1764a5]" :stroke-width="1.8" aria-hidden="true" />

@@ -13,15 +13,15 @@ const partners = [
 </script>
 
 <template>
-  <section id="technology-ecosystem" aria-labelledby="technology-ecosystem-title" class="scroll-mt-20 bg-[#f8faff] py-20 sm:py-24 lg:py-28">
-    <div class="mx-auto w-full max-w-[1440px] px-5 sm:px-8 lg:px-12">
+  <section id="technology-ecosystem" aria-labelledby="technology-ecosystem-title" class="scroll-mt-20 bg-[#f8faff] section-space">
+    <div class="site-container">
       <div class="mx-auto max-w-[780px] text-center">
         <p class="font-mono text-[10px] font-bold uppercase tracking-[0.18em] text-[#225a91]">Global OEM Alliance</p>
         <h2 id="technology-ecosystem-title" class="mt-3 text-[clamp(2rem,3.2vw,3.1rem)] font-bold leading-[1.1] tracking-[-0.045em] text-[#17365f]">Technology Ecosystem</h2>
         <p class="mx-auto mt-3 max-w-[760px] text-[14px] leading-[1.6] text-[#485668] sm:text-[15px]">Working with globally recognized OEM partners to deliver verified enterprise hardware and authentic supply chain reliability across Myanmar.</p>
       </div>
 
-      <ul class="mt-10 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+      <ul class="section-content-gap grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
         <li v-for="partner in partners" :key="partner.name" class="flex min-h-[145px] min-w-0 flex-col items-center justify-center rounded-[4px] bg-white px-5 py-5 text-center shadow-[0_1px_2px_rgba(26,56,95,0.035)]">
           <h3 class="text-[18px] font-bold leading-[1.15] tracking-[-0.03em] text-[#17365f]">{{ partner.name }}</h3>
           <p class="mt-1.5 font-mono text-[10px] font-bold uppercase tracking-[0.1em] text-[#1764a5]">{{ partner.specialty }}</p>

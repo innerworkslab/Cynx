@@ -9,8 +9,8 @@ const telemetryDetails = [
 </script>
 
 <template>
-  <section aria-labelledby="technology-partner-title" class="bg-[#eef3ff] py-20 sm:py-24 lg:py-28">
-    <div class="mx-auto grid w-full max-w-[1360px] items-center gap-10 px-5 sm:px-8 lg:grid-cols-[minmax(0,.85fr)_minmax(0,1.15fr)] lg:gap-14 lg:px-10">
+  <section aria-labelledby="technology-partner-title" class="bg-[#eef3ff] section-space">
+    <div class="grid items-center gap-10 lg:grid-cols-[minmax(0,.85fr)_minmax(0,1.15fr)] lg:gap-14 site-container">
       <aside aria-label="Illustrative security operations telemetry" class="min-w-0 rounded-[3px] bg-[#0c2d55] p-5 text-white shadow-[0_12px_24px_rgba(12,45,85,0.16)] sm:p-6">
         <div class="flex flex-wrap items-center justify-between gap-2 font-mono text-[10px] uppercase tracking-[0.1em] text-[#a5d6e7]">
           <span class="inline-flex items-center gap-2"><span class="size-1.5 rounded-full bg-[#69e5df]" aria-hidden="true"></span>SOC Telemetry Runtime</span>

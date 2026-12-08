@@ -3,7 +3,7 @@ import { onMounted, onUnmounted, ref } from 'vue'
 import { ChevronDown, Mail, MapPin, Menu, Phone, X } from '@lucide/vue'
 import { site } from '@/config/site'
 
-defineProps<{ showTopBar?: boolean }>()
+withDefaults(defineProps<{ showTopBar?: boolean }>(), { showTopBar: true })
 
 const menuOpen = ref(false)
 const mobileSubmenu = ref<string | null>(null)
@@ -69,18 +69,18 @@ onUnmounted(() => {
 </script>
 
 <template>
-  <header ref="headerElement" class="relative z-30 border-b border-[#e6ebf3] bg-white" @keydown.esc.stop.prevent="onEscape">
+  <header ref="headerElement" class="sticky top-0 z-50 border-b border-[#e6ebf3] bg-white shadow-[0_4px_18px_rgba(12,45,85,0.07)]" @keydown.esc.stop.prevent="onEscape">
     <div v-if="showTopBar" class="bg-[#0a2d57] text-[#dbe8f7]">
-      <div class="mx-auto flex min-h-8 w-full max-w-[1360px] items-center justify-between gap-4 px-5 text-[11px] sm:px-8 lg:px-10">
-        <div class="flex min-w-0 items-center gap-4 sm:gap-6">
-          <a :href="site.contact.phoneHref" class="hidden items-center gap-1.5 hover:text-white sm:inline-flex"><Phone class="size-3 text-sky-300" aria-hidden="true" />{{ site.contact.phone }}</a>
-          <a :href="`mailto:${site.contact.email}`" class="inline-flex min-w-0 items-center gap-1.5 hover:text-white"><Mail class="size-3 shrink-0 text-sky-300" aria-hidden="true" /><span class="truncate">{{ site.contact.email }}</span></a>
-          <span class="hidden items-center gap-1.5 md:inline-flex"><MapPin class="size-3 text-sky-300" aria-hidden="true" />{{ site.contact.location }}</span>
+      <div class="grid grid-cols-[1fr_auto] items-center gap-x-4 gap-y-1 py-2 text-[11px] lg:flex lg:min-h-9 lg:gap-5 lg:py-1 site-container">
+        <div class="flex min-w-0 items-center gap-5">
+          <a :href="site.contact.phoneHref" class="inline-flex shrink-0 items-center gap-1.5 hover:text-white"><Phone class="size-3 text-sky-300" aria-hidden="true" />{{ site.contact.phone }}</a>
+          <a :href="`mailto:${site.contact.email}`" class="hidden min-w-0 items-center gap-1.5 hover:text-white xl:inline-flex"><Mail class="size-3 shrink-0 text-sky-300" aria-hidden="true" /><span class="truncate">{{ site.contact.email }}</span></a>
         </div>
-        <span class="inline-flex shrink-0 items-center gap-1.5 font-mono text-[10px] font-semibold tracking-[0.1em] text-[#9ee9f8]"><span class="size-1.5 rounded-full bg-[#65d7e6]" aria-hidden="true"></span>SOC ACTIVE</span>
+        <span class="col-span-2 row-start-2 inline-flex min-w-0 items-start gap-1.5 leading-[1.35] lg:flex-1 lg:items-center"><MapPin class="mt-0.5 size-3 shrink-0 text-sky-300 lg:mt-0" aria-hidden="true" />{{ site.contact.location }}</span>
+        <span class="col-start-2 row-start-1 inline-flex shrink-0 items-center gap-1.5 font-mono text-[10px] font-semibold tracking-[0.1em] text-[#9ee9f8] lg:ml-auto"><span class="size-1.5 rounded-full bg-[#65d7e6]" aria-hidden="true"></span>SOC ACTIVE</span>
       </div>
     </div>
-    <div class="mx-auto flex min-h-[76px] w-full max-w-[1360px] items-center justify-between gap-5 px-5 sm:px-8 lg:px-10">
+    <div class="flex min-h-[76px] items-center justify-between gap-5 site-container">
       <a class="flex shrink-0 flex-col justify-center leading-none text-[#113c70]" href="/" :aria-label="site.name + ' home'" @click="closeMenus">
         <strong class="text-[22px] font-extrabold tracking-[-0.075em]">CyNetX</strong>
         <span class="mt-0.5 font-mono text-[7px] font-bold tracking-[0.19em]">ENTERPRISE</span>

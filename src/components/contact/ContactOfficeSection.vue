@@ -22,8 +22,8 @@ const visitorNotes = [
 </script>
 
 <template>
-  <section id="visit-office" aria-labelledby="visit-office-title" class="scroll-mt-20 bg-[#eef3ff] py-16 sm:py-20 lg:py-24">
-    <div class="mx-auto w-full max-w-[1360px] px-5 sm:px-8 lg:px-10">
+  <section id="visit-office" aria-labelledby="visit-office-title" class="scroll-mt-20 bg-[#eef3ff] section-space">
+    <div class="site-container">
       <div class="flex flex-col gap-5 sm:flex-row sm:items-end sm:justify-between">
         <div class="max-w-[830px]">
           <p class="inline-flex items-center gap-1.5 font-mono text-[10px] font-bold uppercase tracking-[0.12em] text-[#225a91]"><Building2 class="size-3.5" aria-hidden="true" />Physical Headquarters &amp; Lab</p>
@@ -33,7 +33,7 @@ const visitorNotes = [
         <a :href="site.contact.mapsHref" target="_blank" rel="noopener noreferrer" class="inline-flex min-h-11 shrink-0 items-center justify-center gap-2 self-start rounded-[2px] bg-[#0a376b] px-5 py-3 text-[12px] font-semibold text-white transition-colors hover:bg-[#15528e] focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#4a90d4] sm:mb-1 sm:self-auto">Open in Google Maps <ExternalLink class="size-3.5" aria-hidden="true" /></a>
       </div>
 
-      <div class="mt-9 grid overflow-hidden rounded-[9px] bg-white shadow-[0_7px_20px_rgba(25,54,92,0.11)] lg:grid-cols-[minmax(0,1.16fr)_minmax(0,0.84fr)]">
+      <div class="section-content-gap grid overflow-hidden rounded-[9px] bg-white shadow-[0_7px_20px_rgba(25,54,92,0.11)] lg:grid-cols-[minmax(0,1.16fr)_minmax(0,0.84fr)]">
         <div class="relative flex min-h-[350px] flex-col overflow-hidden bg-[#00383b] text-white sm:min-h-[430px] lg:min-h-[470px]" role="img" aria-label="Schematic locator for CyNetX headquarters at Pearl Condominium in Bahan, Yangon">
           <svg class="pointer-events-none absolute inset-0 h-full w-full" viewBox="0 0 800 550" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
             <path d="M-60 312 L870 286" fill="none" stroke="#1b777a" stroke-width="10" opacity=".8" />

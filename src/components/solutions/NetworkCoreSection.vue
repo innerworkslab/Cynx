@@ -28,14 +28,14 @@ const capabilities = [
 </script>
 
 <template>
-  <section id="network-core" aria-labelledby="network-core-title" class="bg-[#f9faff] py-16 sm:py-20 lg:py-24">
-    <div class="mx-auto w-full max-w-[1360px] px-5 sm:px-8 lg:px-10">
+  <section id="network-core" aria-labelledby="network-core-title" class="bg-[#f9faff] section-space">
+    <div class="site-container">
       <div class="max-w-[790px]">
         <h2 id="network-core-title" class="text-[clamp(2.1rem,3.2vw,3.1rem)] leading-[1.1] font-bold tracking-[-0.05em] text-[#17365f]">Network Core Infrastructure &amp; Engineering</h2>
         <p class="mt-3 max-w-[770px] text-[16px] leading-[1.6] text-[#485668]">CyNetX designs and constructs reliable, high-performance network infrastructure for organizations requiring deterministic latency, rock-solid uptime, and scalable campus/metro connectivity.</p>
       </div>
 
-      <div class="mt-9 grid gap-5 lg:grid-cols-[minmax(0,1.35fr)_minmax(0,.95fr)] lg:items-stretch">
+      <div class="section-content-gap grid gap-5 lg:grid-cols-[minmax(0,1.35fr)_minmax(0,.95fr)] lg:items-stretch">
         <div class="grid gap-4">
           <article v-for="capability in capabilities" :key="capability.title" class="info-tile min-w-0 bg-white px-5 py-5 shadow-[0_1px_3px_rgba(26,56,95,0.035)] sm:px-6 sm:py-6">
             <div class="flex items-start gap-3">

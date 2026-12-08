@@ -31,15 +31,15 @@ const values = [
 </script>
 
 <template>
-  <section id="values" aria-labelledby="values-title" class="bg-[#f9faff] py-16 sm:py-20 lg:py-24">
-    <div class="mx-auto w-full max-w-[1360px] px-5 sm:px-8 lg:px-10">
+  <section id="values" aria-labelledby="values-title" class="bg-[#f9faff] section-space">
+    <div class="site-container">
       <div class="max-w-[790px]">
         <p class="font-mono text-[11px] font-bold uppercase tracking-[0.16em] text-[#225a91]">Our Values</p>
-        <h2 id="values-title" class="mt-2 text-[clamp(2rem,3.1vw,3rem)] leading-[1.1] font-bold tracking-[-0.045em] text-[#17365f]">Principles That Guide Us</h2>
+        <h2 id="values-title" class="mt-2 text-[clamp(2rem,3.1vw,3rem)] leading-[1.1] font-bold tracking-[-0.045em] text-[#17365f]">Our Value</h2>
         <p class="mt-3 max-w-[720px] text-[16px] leading-[1.6] text-[#485668]">Structural standards and corporate responsibilities govern every engagement and deployment across Southeast Asia.</p>
       </div>
 
-      <ol class="mt-9 grid gap-4 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-5 xl:gap-5">
+      <ol class="section-content-gap grid gap-4 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-5 xl:gap-5">
         <li v-for="(value, index) in values" :key="value.title" class="service-card flex min-w-0 flex-col bg-white px-5 py-5 shadow-[0_1px_2px_rgba(26,56,95,0.035)] sm:min-h-[230px] sm:px-6 sm:py-6">
           <div class="flex items-center justify-between gap-3 text-[#17609a]">
             <span class="font-mono text-[10px] font-bold tracking-[0.12em]">#{{ index + 1 }}</span>

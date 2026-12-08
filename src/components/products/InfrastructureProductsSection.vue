@@ -32,8 +32,8 @@ const products = [
 </script>
 
 <template>
-  <section id="infrastructure-products" aria-labelledby="infrastructure-products-title" class="scroll-mt-20 bg-[#eef3ff] py-20 sm:py-24 lg:py-28">
-    <div class="mx-auto w-full max-w-[1440px] px-5 sm:px-8 lg:px-12">
+  <section id="infrastructure-products" aria-labelledby="infrastructure-products-title" class="scroll-mt-20 bg-[#eef3ff] section-space">
+    <div class="site-container">
       <div class="flex flex-col gap-5 sm:flex-row sm:items-end sm:justify-between">
         <div class="max-w-[780px]">
           <p class="font-mono text-[10px] font-bold uppercase tracking-[0.18em] text-[#225a91]">05. Physical Layer &amp; Passive Builds</p>
@@ -45,7 +45,7 @@ const products = [
         </div>
       </div>
 
-      <div class="mt-10 grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
+      <div class="section-content-gap grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
         <article v-for="product in products" :key="product.title" class="flex min-w-0 flex-col rounded-[4px] bg-white px-5 py-6 shadow-[0_1px_2px_rgba(26,56,95,0.04)] sm:px-6">
           <div class="flex size-10 items-center justify-center bg-[#edf3ff] text-[#174d83]"><component :is="product.icon" class="size-5" :stroke-width="1.8" aria-hidden="true" /></div>
           <h3 class="mt-5 text-[20px] font-semibold leading-[1.16] tracking-[-0.035em] text-[#15345d]">{{ product.title }}</h3>

@@ -34,7 +34,7 @@ const socialLinks = [
 
 <template>
   <footer class="bg-[#0b2b55] text-[#aebfd3]">
-    <div class="mx-auto grid w-full max-w-[1360px] gap-9 px-5 py-10 sm:grid-cols-2 sm:px-8 lg:grid-cols-[1.65fr_0.8fr_0.8fr_0.85fr] lg:gap-10 lg:px-10 lg:py-11">
+    <div class="grid gap-8 py-12 sm:grid-cols-2 lg:grid-cols-[1.65fr_0.8fr_0.8fr_0.85fr] lg:gap-10 lg:py-14 site-container">
       <div>
         <a href="/" class="inline-flex items-center gap-2 text-white focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-white" :aria-label="site.name + ' home'">
           <span class="flex size-7 items-center justify-center rounded-[2px] bg-[#154579] font-mono text-[15px] font-bold text-[#a3e9f8]" aria-hidden="true">C</span>
@@ -65,7 +65,7 @@ const socialLinks = [
     </div>
 
     <div class="bg-[#082e3d]">
-      <div class="mx-auto flex w-full max-w-[1360px] flex-col gap-2 px-5 py-3 font-mono text-[9px] tracking-[0.04em] text-[#a6c6c8] sm:px-8 lg:flex-row lg:items-center lg:justify-between lg:px-10">
+      <div class="flex flex-col gap-2 py-3 font-mono text-[9px] tracking-[0.04em] text-[#a6c6c8] lg:flex-row lg:items-center lg:justify-between site-container">
         <p>© {{ new Date().getFullYear() }} CyNetX Co., Ltd. Enterprise Systems Engineering. All rights reserved.</p>
         <p>Security Protocol v4.2 <span class="ml-3 text-[#8be5d5]">Yangon Central Node [MM-RGN]</span></p>
       </div>

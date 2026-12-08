@@ -14,15 +14,15 @@ const capabilities = [
 </script>
 
 <template>
-  <section id="technology-products" aria-labelledby="technology-products-title" class="bg-[#eef3ff] py-16 sm:py-20 lg:py-24">
-    <div class="mx-auto w-full max-w-[1360px] px-5 sm:px-8 lg:px-10">
+  <section id="technology-products" aria-labelledby="technology-products-title" class="bg-[#eef3ff] section-space">
+    <div class="site-container">
       <div class="max-w-[790px]">
         <p class="font-mono text-[11px] font-bold uppercase tracking-[0.16em] text-[#225a91]">Enterprise Solutions Architecture</p>
         <h2 id="technology-products-title" class="mt-2 text-[clamp(2.1rem,3.2vw,3.1rem)] leading-[1.1] font-bold tracking-[-0.05em] text-[#17365f]">Enterprise Technology Products</h2>
         <p class="mt-3 max-w-[760px] text-[16px] leading-[1.6] text-[#485668]">End-to-end technical lifecycle coverage designed to architect, implement, defend, and sustain mission-critical operations.</p>
       </div>
 
-      <ol class="mt-9 grid gap-4 sm:grid-cols-2 lg:grid-cols-4 lg:gap-5">
+      <ol class="section-content-gap grid gap-4 sm:grid-cols-2 lg:grid-cols-4 lg:gap-5">
         <li v-for="(capability, index) in capabilities" :key="capability.title" class="info-tile flex min-w-0 flex-col bg-white px-5 py-5 shadow-[0_1px_3px_rgba(26,56,95,.035)] sm:min-h-[180px] sm:px-6 sm:py-6">
           <div class="flex items-center justify-between gap-3 text-[#17609a]">
             <span class="font-mono text-[11px] font-bold uppercase tracking-[0.08em]">{{ String(index + 1).padStart(2, '0') }} / {{ capability.stage }}</span>

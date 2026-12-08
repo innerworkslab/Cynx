@@ -57,13 +57,13 @@ function submitInquiry() {
 </script>
 
 <template>
-  <section id="product-consultation" aria-labelledby="product-consultation-title" class="scroll-mt-20 bg-[radial-gradient(circle_at_55%_38%,#1d5792_0%,#104276_43%,#082b58_100%)] py-20 text-white sm:py-24 lg:py-28">
-    <div class="mx-auto grid w-full max-w-[1440px] items-center gap-12 px-5 sm:px-8 lg:grid-cols-[minmax(0,1.3fr)_minmax(370px,0.85fr)] lg:gap-16 lg:px-12">
+  <section id="product-consultation" aria-labelledby="product-consultation-title" class="scroll-mt-20 bg-[radial-gradient(circle_at_55%_38%,#1d5792_0%,#104276_43%,#082b58_100%)] text-white section-space">
+    <div class="grid items-center gap-12 lg:grid-cols-[minmax(0,1.3fr)_minmax(370px,0.85fr)] lg:gap-16 site-container">
       <div class="min-w-0">
         <p class="inline-flex items-center gap-2 bg-[#063e38] px-2.5 py-1 font-mono text-[10px] font-bold uppercase tracking-[0.12em] text-[#a1efd6]"><span class="size-1.5 rounded-full bg-[#7fe1c6]" aria-hidden="true"></span>Full Lifecycle Assurance</p>
         <h2 id="product-consultation-title" class="mt-7 max-w-[740px] text-[clamp(2.3rem,3.5vw,3.5rem)] font-bold leading-[1.08] tracking-[-0.045em]">More Than Technology Supply</h2>
         <p class="mt-5 max-w-[750px] text-[15px] leading-[1.7] text-[#b9cce5] sm:text-[16px]">CyNetX combines enterprise technology products with engineering expertise, professional technical support and after-sales services. Every hardware deployment is backed by certified engineers, pre-configuration staging, on-site commissioning, and guaranteed SLA support.</p>
-        <div class="mt-9 grid gap-3 sm:grid-cols-3">
+        <div class="section-content-gap grid gap-3 sm:grid-cols-3">
           <div v-for="assurance in assurances" :key="assurance.title" class="min-w-0 bg-[#0a3364]/80 px-4 py-5">
             <component :is="assurance.icon" class="size-5 text-[#83e5e9]" :stroke-width="1.8" aria-hidden="true" />
             <h3 class="mt-3 text-[16px] font-semibold leading-[1.2] text-white">{{ assurance.title }}</h3>

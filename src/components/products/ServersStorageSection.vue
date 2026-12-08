@@ -7,8 +7,8 @@ const ecosystem = ['Dell Technologies', 'HPE', 'NetApp', 'Huawei']
 </script>
 
 <template>
-  <section id="servers-storage" aria-labelledby="servers-storage-title" class="bg-[#f8faff] py-20 sm:py-24 lg:py-28">
-    <div class="mx-auto w-full max-w-[1440px] px-5 sm:px-8 lg:px-12">
+  <section id="servers-storage" aria-labelledby="servers-storage-title" class="bg-[#f8faff] section-space">
+    <div class="site-container">
       <div class="flex flex-col gap-5 sm:flex-row sm:items-end sm:justify-between">
         <div class="max-w-[790px]">
           <p class="font-mono text-[10px] font-bold uppercase tracking-[0.18em] text-[#225a91]">01. Compute &amp; Resilient Data Storage</p>
@@ -21,7 +21,7 @@ const ecosystem = ['Dell Technologies', 'HPE', 'NetApp', 'Huawei']
         </div>
       </div>
 
-      <article class="mt-10 grid gap-0 rounded-[4px] border border-[#e9eef8] bg-white p-4 shadow-[0_1px_2px_rgba(26,56,95,0.035)] lg:grid-cols-[minmax(0,1.3fr)_minmax(0,0.9fr)] lg:items-stretch">
+      <article class="section-content-gap grid gap-0 rounded-[4px] border border-[#e9eef8] bg-white p-4 shadow-[0_1px_2px_rgba(26,56,95,0.035)] lg:grid-cols-[minmax(0,1.3fr)_minmax(0,0.9fr)] lg:items-stretch">
         <ProductImagePlaceholder :src="site.productImages.serversStorage.src" :alt="site.productImages.serversStorage.alt" label="Server & storage product" />
         <div class="flex min-w-0 flex-col justify-center px-4 py-6 sm:px-7 lg:px-9">
           <p class="inline-flex self-start items-center gap-1.5 bg-[#edf3ff] px-2 py-1 font-mono text-[10px] font-bold uppercase tracking-[0.1em] text-[#315a8a]"><span class="size-1.5 rounded-full bg-[#58b7d4]" aria-hidden="true"></span>Hardware Showcase</p>
